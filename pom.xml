@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>ed</groupId>
+    <artifactId>estrutura-de-dados-2</artifactId>
+    <version>1.0</version>
+    <packaging>pom</packaging>
+
+    <!-- Cada pasta é um projeto independente. Este arquivo só reúne o que é comum a todos. -->
+    <modules>
+        <module>1-revisao_vetores</module>
+        <module>2-revisao_pilhas/pilha_estatica</module>
+        <module>2-revisao_pilhas/pilha_encadeada</module>
+        <module>3-revisao_filas</module>
+        <module>4-revisao-deque</module>
+        <module>5-revisao_listas_ligadas/lista_ligada_1</module>
+        <module>5-revisao_listas_ligadas/lista_ligada_2</module>
+        <module>5-revisao_listas_ligadas/lista_duplamente_ligada</module>
+        <module>5-revisao_listas_ligadas/lista_duplamente_ligada_circular</module>
+        <module>6-bst</module>
+        <module>7-avl</module>
+        <module>8-b_tree</module>
+        <module>9-b_plus_tree</module>
+        <module>10-generic_tree/matrix</module>
+        <module>10-generic_tree/linked_list</module>
+        <module>10-generic_tree/list_graph</module>
+        <module>11-hash_table/open_addressing</module>
+        <module>11-hash_table/chaining_list</module>
+        <module>11-hash_table/chaining_tree</module>
+    </modules>
+
+    <properties>
+        <maven.compiler.release>17</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.14.5</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <sourceDirectory>src</sourceDirectory>
+        <testSourceDirectory>test</testSourceDirectory>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.14.1</version>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.5.4</version>
+            </plugin>
+        </plugins>
+    </build>
+</project>

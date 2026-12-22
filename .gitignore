@@ -1,0 +1,16 @@
+# compilação
+target/
+bin/
+*.class
+
+# IDEs
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+.vscode/
+
+# sistema
+.DS_Store
+Thumbs.db
